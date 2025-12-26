@@ -1,0 +1,13 @@
+[build]
+builder = "nixpacks"
+
+[deploy]
+startCommand = "npm start"
+
+[variables]
+ROOT_DOMAIN = "up.railway.app"
+SERVICE_NAME = "railway-vpn3"
+PROXY_BANK_URL = "https://raw.githubusercontent.com/FoolVPN-ID/Nautica/main/proxyList.txt"
+PROXY_HEALTH_CHECK_API = "https://id1.foolvpn.me/api/v1/check"
+CONVERTER_URL = "https://api.foolvpn.me/convert"
+PORT = "3000"
